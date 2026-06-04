@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Wireless Mouse",
+    "price": 29.99,
+    "description": "Ergonomic wireless mouse with USB receiver"
+  },
+  {
+    "name": "Mechanical Keyboard",
+    "price": 89.99,
+    "description": "RGB backlit mechanical keyboard with blue switches"
+  },
+  {
+    "name": "USB-C Hub",
+    "price": 45.50,
+    "description": "7-in-1 USB-C hub with HDMI, USB-A, SD card reader"
+  },
+  {
+    "name": "Laptop Stand",
+    "price": 34.99,
+    "description": "Adjustable aluminum laptop stand, fits up to 17 inches"
+  },
+  {
+    "name": "Noise Cancelling Headphones",
+    "price": 199.99,
+    "description": "Over-ear Bluetooth headphones with active noise cancellation"
+  },
+  {
+    "name": "Webcam 1080p",
+    "price": 59.99,
+    "description": "Full HD webcam with built-in microphone and privacy cover"
+  },
+  {
+    "name": "Monitor 27 inch",
+    "price": 299.99,
+    "description": "4K IPS monitor with 60Hz refresh rate"
+  },
+  {
+    "name": "Desk Lamp",
+    "price": 39.99,
+    "description": "LED desk lamp with adjustable brightness and color temperature"
+  },
+  {
+    "name": "External SSD 1TB",
+    "price": 109.99,
+    "description": "Portable USB-C SSD, read speed up to 1050MB/s"
+  },
+  {
+    "name": "Mouse Pad XL",
+    "price": 19.99,
+    "description": "Large gaming mouse pad with stitched edges, 900x400mm"
+  }
+]
